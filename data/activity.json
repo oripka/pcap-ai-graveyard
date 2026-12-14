@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "top": 40,
   "work": 5,
   "repos": {
@@ -51,6 +51,12 @@
       "commits": 16,
       "capped": false
     },
+    "MSVKManeesh/Projects": {
+      "active_months": 6,
+      "working_months": 5,
+      "commits": 162,
+      "capped": false
+    },
     "Gurjas2112/Wireshark_PCAP_Anomaly_Detection": {
       "active_months": 5,
       "working_months": 0,
@@ -81,6 +87,12 @@
       "commits": 7,
       "capped": false
     },
+    "khuynh22/mcp-wireshark": {
+      "active_months": 8,
+      "working_months": 3,
+      "commits": 33,
+      "capped": false
+    },
     "Richierich69696/AI-Boosted-Intrusion-Sniffer": {
       "active_months": 2,
       "working_months": 0,
@@ -93,28 +105,16 @@
       "commits": 131,
       "capped": false
     },
+    "ninedter/pcap-hunter": {
+      "active_months": 2,
+      "working_months": 2,
+      "commits": 500,
+      "capped": true
+    },
     "burak1203/Cyber-Security-LLM": {
       "active_months": 2,
       "working_months": 1,
       "commits": 13,
-      "capped": false
-    },
-    "khuynh22/mcp-wireshark": {
-      "active_months": 7,
-      "working_months": 3,
-      "commits": 32,
-      "capped": false
-    },
-    "ninedter/pcap-hunter": {
-      "active_months": 9,
-      "working_months": 6,
-      "commits": 184,
-      "capped": false
-    },
-    "MSVKManeesh/Projects": {
-      "active_months": 5,
-      "working_months": 4,
-      "commits": 149,
       "capped": false
     },
     "greywolf8/PCAP-Analyzer": {
@@ -122,6 +122,18 @@
       "working_months": 0,
       "commits": 12,
       "capped": false
+    },
+    "RainyMarks/RainyMCP": {
+      "active_months": 2,
+      "working_months": 0,
+      "commits": 4,
+      "capped": false
+    },
+    "NotYuSheng/TracePcap": {
+      "active_months": 2,
+      "working_months": 2,
+      "commits": 500,
+      "capped": true
     },
     "Veer-Parikh/fyp": {
       "active_months": 6,
@@ -135,11 +147,11 @@
       "commits": 83,
       "capped": false
     },
-    "NotYuSheng/TracePcap": {
-      "active_months": 2,
-      "working_months": 2,
-      "commits": 500,
-      "capped": true
+    "bx33661/Wireshark-MCP": {
+      "active_months": 10,
+      "working_months": 8,
+      "commits": 192,
+      "capped": false
     },
     "wgthomas/wireshark-mcp": {
       "active_months": 2,
@@ -153,16 +165,10 @@
       "commits": 4,
       "capped": false
     },
-    "bx33661/Wireshark-MCP": {
-      "active_months": 10,
-      "working_months": 7,
-      "commits": 190,
-      "capped": false
-    },
     "netwho/PacketCircle": {
       "active_months": 7,
       "working_months": 5,
-      "commits": 195,
+      "commits": 209,
       "capped": false
     },
     "SyntheticSovereign/Azure-SOC-AI-Enhanced-Homelab": {
@@ -201,22 +207,28 @@
       "commits": 72,
       "capped": false
     },
-    "hemanjali2130/dns-anomaly-detection": {
-      "active_months": 2,
-      "working_months": 0,
-      "commits": 4,
-      "capped": false
-    },
     "ClementG91/MCP-FlowSentinel": {
       "active_months": 6,
       "working_months": 5,
       "commits": 74,
       "capped": false
     },
+    "hemanjali2130/dns-anomaly-detection": {
+      "active_months": 2,
+      "working_months": 0,
+      "commits": 4,
+      "capped": false
+    },
     "niusulong/TShark2MCP": {
       "active_months": 2,
       "working_months": 2,
       "commits": 14,
+      "capped": false
+    },
+    "ProxymanApp/TCPViewer": {
+      "active_months": 9,
+      "working_months": 9,
+      "commits": 193,
       "capped": false
     },
     "RainbowCloudLabs/omcipcap": {
@@ -229,18 +241,6 @@
       "active_months": 5,
       "working_months": 3,
       "commits": 28,
-      "capped": false
-    },
-    "Gammell53/packet-pilot": {
-      "active_months": 6,
-      "working_months": 4,
-      "commits": 62,
-      "capped": false
-    },
-    "ProxymanApp/TCPViewer": {
-      "active_months": 9,
-      "working_months": 9,
-      "commits": 191,
       "capped": false
     }
   }

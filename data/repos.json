@@ -2,21 +2,21 @@
  {
   "repo": "ProxymanApp/TCPViewer",
   "description": "The best-in-class macOS app to See every packet clearly on your Mac. Alternative to Wireshark",
-  "stars": 613,
+  "stars": 614,
   "topics": [
    "wireshark"
   ],
   "language": "Swift",
   "homepage": "https://tcpviewer.proxyman.com/",
   "created": "2026-04-23",
-  "last_push": "2026-12-01",
+  "last_push": "2026-12-14",
   "archived": false,
   "first_seen": "2026-11-24"
  },
  {
   "repo": "0xKoda/WireMCP",
   "description": "An MCP for WireShark (tshark). Empower LLM's with realtime network traffic analysis capability",
-  "stars": 610,
+  "stars": 611,
   "topics": [
    "llm",
    "mcp",
@@ -33,7 +33,7 @@
  {
   "repo": "bx33661/Wireshark-MCP",
   "description": "Wireshark-MCP，Give your AI assistant a packet analyzer. Drop a .pcap file, ask questions in plain English — get answers backed by real tshark data.",
-  "stars": 434,
+  "stars": 444,
   "topics": [
    "ai-agents",
    "mcp",
@@ -46,14 +46,14 @@
   "language": "Python",
   "homepage": "",
   "created": "2026-02-07",
-  "last_push": "2026-12-02",
+  "last_push": "2026-12-12",
   "archived": false,
   "first_seen": "2026-11-24"
  },
  {
   "repo": "sebaandrada-cell/PcapAnalyzer",
   "description": "Free, self-hosted pcap analyzer with 27 problem detectors and AI investigation",
-  "stars": 258,
+  "stars": 263,
   "topics": [
    "fastapi",
    "network-troubleshooting",
@@ -65,14 +65,14 @@
   "language": "Python",
   "homepage": "https://pcap-analyzer-seven.vercel.app",
   "created": "2026-10-21",
-  "last_push": "2026-12-05",
+  "last_push": "2026-12-14",
   "archived": false,
   "first_seen": "2026-11-24"
  },
  {
   "repo": "ninedter/pcap-hunter",
   "description": "🔍 AI-assisted threat-hunting workbench for SOC and DFIR analysts — turns raw PCAPs into actionable intel with a Zeek + tshark pipeline, C2/beacon detection, JA3 fingerprinting, MITRE ATT&CK mapping, OSINT enrichment, and multilingual reports from local or cloud LLMs.",
-  "stars": 178,
+  "stars": 182,
   "topics": [
    "blue-team",
    "cybersecurity",
@@ -98,7 +98,7 @@
   "language": "Python",
   "homepage": "",
   "created": "2025-11-22",
-  "last_push": "2026-12-01",
+  "last_push": "2026-12-14",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -212,14 +212,14 @@
   "language": "Python",
   "homepage": "",
   "created": "2025-11-04",
-  "last_push": "2026-11-16",
+  "last_push": "2026-12-11",
   "archived": false,
   "first_seen": "2026-11-24"
  },
  {
   "repo": "NotYuSheng/TracePcap",
   "description": "Open-source, self-hosted PCAP analyzer for network forensics: device discovery, network maps, Suricata and nDPI threat detection, change monitoring, and local-LLM incident stories. Runs fully offline.",
-  "stars": 58,
+  "stars": 70,
   "topics": [
    "blue-team",
    "cybersecurity",
@@ -245,7 +245,7 @@
   "language": "Java",
   "homepage": "https://notyusheng.github.io/TracePcap/",
   "created": "2026-01-31",
-  "last_push": "2026-12-05",
+  "last_push": "2026-12-14",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -295,7 +295,25 @@
   "language": "Rust",
   "homepage": "https://sipnab.com",
   "created": "2026-06-13",
-  "last_push": "2026-12-06",
+  "last_push": "2026-12-14",
+  "archived": false,
+  "first_seen": "2026-11-24"
+ },
+ {
+  "repo": "netwho/PacketCircle",
+  "description": "Wireshark Plugin for traffic-matrix visualisation",
+  "stars": 35,
+  "topics": [
+   "network-analysis",
+   "network-analyzer",
+   "packet-analysis",
+   "wireshark",
+   "wireshark-plugin"
+  ],
+  "language": "C",
+  "homepage": "",
+  "created": "2026-02-13",
+  "last_push": "2026-12-09",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -345,27 +363,9 @@
   "first_seen": "2026-11-24"
  },
  {
-  "repo": "netwho/PacketCircle",
-  "description": "Wireshark Plugin for traffic-matrix visualisation",
-  "stars": 33,
-  "topics": [
-   "network-analysis",
-   "network-analyzer",
-   "packet-analysis",
-   "wireshark",
-   "wireshark-plugin"
-  ],
-  "language": "C",
-  "homepage": "",
-  "created": "2026-02-13",
-  "last_push": "2026-12-07",
-  "archived": false,
-  "first_seen": "2026-11-24"
- },
- {
   "repo": "sarthaksiddha/Wireshark-mcp",
   "description": "Model Context Protocol for Claude and similar AI systems",
-  "stars": 32,
+  "stars": 33,
   "topics": [],
   "language": "Python",
   "homepage": "",
@@ -458,14 +458,14 @@
   "language": "Python",
   "homepage": "",
   "created": "2026-11-19",
-  "last_push": "2026-11-19",
+  "last_push": "2026-12-13",
   "archived": false,
   "first_seen": "2026-11-24"
  },
  {
   "repo": "noor202401938-netizen/packet-chef-mcp",
   "description": "Zero-Dependency Network Forensics & PCAP Protocol Dissection Engine for AI Agents",
-  "stars": 18,
+  "stars": 17,
   "topics": [],
   "language": "JavaScript",
   "homepage": "https://packet-chef-e9d4aqbcf3ggf2hx.eastasia-01.azurewebsites.net/",
@@ -637,7 +637,7 @@
   "created": "2025-05-15",
   "last_push": "2026-11-27",
   "archived": false,
-  "first_seen": "2026-12-07"
+  "first_seen": "2026-12-14"
  },
  {
   "repo": "MuthoniGathiithi/Network-Security-AI-agent",
@@ -661,6 +661,18 @@
   "homepage": "",
   "created": "2025-01-16",
   "last_push": "2026-10-07",
+  "archived": false,
+  "first_seen": "2026-11-24"
+ },
+ {
+  "repo": "shiqingxxs/PCAPdroid-MCP-v2.1-ShiQing",
+  "description": "PCAPdroid-MCP-v2.1-ShiQing",
+  "stars": 6,
+  "topics": [],
+  "language": "Java",
+  "homepage": "",
+  "created": "2026-10-20",
+  "last_push": "2026-10-20",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -718,6 +730,18 @@
   "first_seen": "2026-11-24"
  },
  {
+  "repo": "chenghongxi/pixiu-shell",
+  "description": "SSH, SFTP, live host monitoring, remote packet capture and an AI assistant in one window — a Tauri 2 desktop app that keeps every host and credential on your machine.",
+  "stars": 5,
+  "topics": [],
+  "language": "TypeScript",
+  "homepage": "",
+  "created": "2026-10-20",
+  "last_push": "2026-12-14",
+  "archived": false,
+  "first_seen": "2026-12-14"
+ },
+ {
   "repo": "dngames/wirebuddy",
   "description": "A Wireshark-style packet viewer you and your AI agent use together, over MCP",
   "stars": 5,
@@ -742,7 +766,7 @@
   "language": "TypeScript",
   "homepage": "https://www.npmjs.com/package/wirebuddy",
   "created": "2026-10-26",
-  "last_push": "2026-12-01",
+  "last_push": "2026-12-14",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -767,18 +791,6 @@
   "homepage": "",
   "created": "2025-08-08",
   "last_push": "2026-02-27",
-  "archived": false,
-  "first_seen": "2026-11-24"
- },
- {
-  "repo": "shiqingxxs/PCAPdroid-MCP-v2.1-ShiQing",
-  "description": "PCAPdroid-MCP-v2.1-ShiQing",
-  "stars": 5,
-  "topics": [],
-  "language": "Java",
-  "homepage": "",
-  "created": "2026-10-20",
-  "last_push": "2026-10-20",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -858,6 +870,30 @@
   "last_push": "2025-10-02",
   "archived": false,
   "first_seen": "2026-11-24"
+ },
+ {
+  "repo": "hreskiv/koala-emu",
+  "description": "Network lab emulator for MikroTik: CHR, VPCS and Linux nodes on one Debian host, with a web UI, live Wireshark capture and an MCP server. Bug reports and ideas welcome here.",
+  "stars": 3,
+  "topics": [
+   "chr",
+   "homelab",
+   "kvm",
+   "mcp",
+   "mikrotik",
+   "network-emulator",
+   "network-lab",
+   "networking",
+   "qemu",
+   "routeros",
+   "vpcs"
+  ],
+  "language": "",
+  "homepage": "https://koala-emu.app",
+  "created": "2026-12-05",
+  "last_push": "2026-12-05",
+  "archived": false,
+  "first_seen": "2026-12-07"
  },
  {
   "repo": "LetheYYY/traffic-analysis-agent",
@@ -1076,9 +1112,22 @@
  },
  {
   "repo": "Erlangga235/wireshark-gui-mcp",
-  "description": "",
+  "description": "Local Windows Wireshark MCP server for headless tshark packet analysis and GUI screenshots.",
   "stars": 2,
-  "topics": [],
+  "topics": [
+   "ai-agents",
+   "antigravity",
+   "claude-code",
+   "codex",
+   "developer-tools",
+   "mcp",
+   "opencode",
+   "packet-analysis",
+   "python",
+   "tshark",
+   "windows",
+   "wireshark"
+  ],
   "language": "Python",
   "homepage": "",
   "created": "2026-11-27",
@@ -1272,6 +1321,25 @@
   "homepage": "https://pypi.org/project/tshark-mcp-server/",
   "created": "2026-11-01",
   "last_push": "2026-11-27",
+  "archived": false,
+  "first_seen": "2026-11-24"
+ },
+ {
+  "repo": "main5equence/local-ai-driven-cyber-threat-analysis",
+  "description": "Local AI-powered cybersecurity monitoring platform for network traffic analysis, threat detection, and real-time incident analysis using Ollama, Scapy, Streamlit, and local LLMs.",
+  "stars": 2,
+  "topics": [
+   "cybersecurity",
+   "network-security",
+   "network-traffic-analysis",
+   "ollama",
+   "scapy",
+   "threat-detection"
+  ],
+  "language": "Python",
+  "homepage": "",
+  "created": "2026-05-15",
+  "last_push": "2026-06-06",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -1586,9 +1654,21 @@
   "language": "Python",
   "homepage": "",
   "created": "2026-08-13",
-  "last_push": "2026-11-12",
+  "last_push": "2026-12-10",
   "archived": false,
   "first_seen": "2026-11-24"
+ },
+ {
+  "repo": "Ahmad-Tarawneh/claude-pcap-analyzer",
+  "description": "Claude Skill that reads pcap/pcapng captures without Wireshark: cleartext passwords, port scans, ARP spoofing, DNS tunnelling, beaconing, reverse shells. Tested on 73 real captures.",
+  "stars": 1,
+  "topics": [],
+  "language": "Python",
+  "homepage": "",
+  "created": "2026-12-10",
+  "last_push": "2026-12-10",
+  "archived": false,
+  "first_seen": "2026-12-14"
  },
  {
   "repo": "ai-research00/AegisPCAP",
@@ -1822,7 +1902,7 @@
   "language": "Python",
   "homepage": "",
   "created": "2026-09-30",
-  "last_push": "2026-11-27",
+  "last_push": "2026-12-12",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -1898,7 +1978,7 @@
   "language": "Go",
   "homepage": "",
   "created": "2026-04-11",
-  "last_push": "2026-12-07",
+  "last_push": "2026-12-14",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -2362,7 +2442,7 @@
   "created": "2026-04-14",
   "last_push": "2026-08-10",
   "archived": false,
-  "first_seen": "2026-11-30"
+  "first_seen": "2026-12-07"
  },
  {
   "repo": "jperezduerto/ai-packet-analyzer",
@@ -2374,7 +2454,7 @@
   "created": "2026-04-14",
   "last_push": "2026-08-10",
   "archived": false,
-  "first_seen": "2026-12-07"
+  "first_seen": "2026-12-14"
  },
  {
   "repo": "JustinwkWan/NetSentinel",
@@ -2413,6 +2493,34 @@
   "first_seen": "2026-11-24"
  },
  {
+  "repo": "keyuraghao/arbiter",
+  "description": "CAN bus analyzer for vehicle security research: Wireshark-style GUI, CLI and MCP server with ISO-TP/UDS/OBD-II/J1939/DBC dissection, signal inference, diffing, fingerprinting, IDS and guarded replay.",
+  "stars": 1,
+  "topics": [
+   "automotive-security",
+   "can-bus",
+   "car-hacking",
+   "dbc",
+   "intrusion-detection",
+   "iso-tp",
+   "j1939",
+   "mcp",
+   "model-context-protocol",
+   "obd-ii",
+   "pyside6",
+   "reverse-engineering",
+   "socketcan",
+   "uds",
+   "wireshark"
+  ],
+  "language": "Python",
+  "homepage": "",
+  "created": "2026-12-13",
+  "last_push": "2026-12-14",
+  "archived": false,
+  "first_seen": "2026-12-14"
+ },
+ {
   "repo": "kilrkrow/sift",
   "description": "Light Windows event log viewer with Wireshark-style filtering and an MCP for agents",
   "stars": 1,
@@ -2426,7 +2534,7 @@
   "language": "Pascal",
   "homepage": "",
   "created": "2026-11-13",
-  "last_push": "2026-11-29",
+  "last_push": "2026-12-14",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -2488,25 +2596,6 @@
   "homepage": "",
   "created": "2026-08-17",
   "last_push": "2026-10-05",
-  "archived": false,
-  "first_seen": "2026-11-24"
- },
- {
-  "repo": "main5equence/local-ai-driven-cyber-threat-analysis",
-  "description": "Local AI-powered cybersecurity monitoring platform for network traffic analysis, threat detection, and real-time incident analysis using Ollama, Scapy, Streamlit, and local LLMs.",
-  "stars": 1,
-  "topics": [
-   "cybersecurity",
-   "network-security",
-   "network-traffic-analysis",
-   "ollama",
-   "scapy",
-   "threat-detection"
-  ],
-  "language": "Python",
-  "homepage": "",
-  "created": "2026-05-15",
-  "last_push": "2026-06-06",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -2770,7 +2859,7 @@
   "language": "Go",
   "homepage": "https://www.zhongkuisec.com",
   "created": "2026-06-08",
-  "last_push": "2026-12-07",
+  "last_push": "2026-12-12",
   "archived": false,
   "first_seen": "2026-11-30"
  },
@@ -2807,31 +2896,6 @@
   "homepage": "",
   "created": "2026-06-28",
   "last_push": "2026-06-28",
-  "archived": false,
-  "first_seen": "2026-11-24"
- },
- {
-  "repo": "pes1ug23am910/airtrace",
-  "description": "C11 802.11 capture parser (radiotap, management frames, IEs, EAPOL handshake classification), fuzzed under ASan/UBSan and golden-tested against tshark, plus a Linux hwsim fault lab and rules-vs-LLM triage evaluation in Python.",
-  "stars": 1,
-  "topics": [
-   "802-11",
-   "c",
-   "fuzzing",
-   "hostapd",
-   "libfuzzer",
-   "llm-evaluation",
-   "network-diagnostics",
-   "packet-parser",
-   "pcap",
-   "radiotap",
-   "wifi",
-   "wpa-supplicant"
-  ],
-  "language": "Python",
-  "homepage": "",
-  "created": "2026-09-25",
-  "last_push": "2026-09-27",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -3225,6 +3289,34 @@
   "first_seen": "2026-11-24"
  },
  {
+  "repo": "tuan-finhay/mcp-lens",
+  "description": "Think Wireshark or Charles for MCP. Capture stdio and HTTP traffic, inspect JSON requests and responses, trace agent tool calls, and replay requests to compare results. Runs locally.",
+  "stars": 1,
+  "topics": [
+   "ai-agents",
+   "debugging",
+   "developer-tools",
+   "llm-evaluation",
+   "local-first",
+   "mcp",
+   "mcp-client",
+   "mcp-debugger",
+   "mcp-inspector",
+   "mcp-proxy",
+   "mcp-testing",
+   "model-context-protocol",
+   "observability",
+   "tool-calling",
+   "tracing"
+  ],
+  "language": "JavaScript",
+  "homepage": "",
+  "created": "2026-12-14",
+  "last_push": "2026-12-14",
+  "archived": false,
+  "first_seen": "2026-12-14"
+ },
+ {
   "repo": "UnstableNetwork/Aegis-AIOps",
   "description": "Autonomous network remediation agent using Scapy and local LLMs for closed-loop security.",
   "stars": 1,
@@ -3283,7 +3375,7 @@
   "language": "Python",
   "homepage": "",
   "created": "2026-06-30",
-  "last_push": "2026-12-06",
+  "last_push": "2026-12-14",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -3298,6 +3390,39 @@
   "last_push": "2026-11-07",
   "archived": false,
   "first_seen": "2026-11-24"
+ },
+ {
+  "repo": "wyn-cmd/sift-code",
+  "description": "Cybersecurity focused coding agent (forked from esengine/DeepSeek-Reasonix) with DeepSeek prefix-cache efficiency & cybersecurity/network engineering extensions.",
+  "stars": 1,
+  "topics": [
+   "acp",
+   "ai-agent",
+   "batfish",
+   "bubbletea",
+   "cli",
+   "coding-agent",
+   "cybersecurity",
+   "deepseek",
+   "go",
+   "golang",
+   "harness-ai",
+   "incident-response",
+   "mcp",
+   "network-engineering",
+   "nornir",
+   "nuclei",
+   "osquery",
+   "pcap",
+   "security-tools",
+   "tui"
+  ],
+  "language": "Go",
+  "homepage": "https://wyn-cmd.github.io/sift-code/",
+  "created": "2026-12-11",
+  "last_push": "2026-12-14",
+  "archived": false,
+  "first_seen": "2026-12-14"
  },
  {
   "repo": "yangshouguo/LLMSniffer",
@@ -3508,7 +3633,7 @@
   "language": "Python",
   "homepage": "",
   "created": "2026-09-30",
-  "last_push": "2026-12-05",
+  "last_push": "2026-12-13",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -3671,6 +3796,18 @@
   "last_push": "2026-04-15",
   "archived": false,
   "first_seen": "2026-11-24"
+ },
+ {
+  "repo": "Alpha-Ibrahim01/AI-Powered-Anomaly-Detector-Honeypot-System",
+  "description": "A Computer Networks project that captures live packets with TShark and PyShark and shows them on a real-time Flask dashboard. It tracks TCP, UDP, ICMP and DNS traffic, raises rule-based alerts for port scans and floods, and uses an Isolation Forest model to flag unusual patterns. No database needed.",
+  "stars": 0,
+  "topics": [],
+  "language": "HTML",
+  "homepage": "",
+  "created": "2026-12-12",
+  "last_push": "2026-12-12",
+  "archived": false,
+  "first_seen": "2026-12-14"
  },
  {
   "repo": "am-consultingai/tracespan-mpcp-rtl-demo",
@@ -4032,13 +4169,18 @@
  },
  {
   "repo": "apoorv19151/NetAgent",
-  "description": "AI Agent for PCAP analysis",
+  "description": "PCAP flow ranking and LLM analysis. Local flow inspection with TShark cross-checks.",
   "stars": 0,
-  "topics": [],
+  "topics": [
+   "llm",
+   "pcap",
+   "scapy",
+   "tshark"
+  ],
   "language": "Python",
   "homepage": "",
   "created": "2026-08-31",
-  "last_push": "2026-12-07",
+  "last_push": "2026-12-09",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -4326,6 +4468,30 @@
   "first_seen": "2026-11-24"
  },
  {
+  "repo": "bonyan7/wireshark-ai-assistant",
+  "description": "A secure Windows Wireshark plugin with a local Python bridge for natural-language packet analysis and bounded TShark automation.",
+  "stars": 0,
+  "topics": [],
+  "language": "Python",
+  "homepage": "",
+  "created": "2026-12-12",
+  "last_push": "2026-12-12",
+  "archived": false,
+  "first_seen": "2026-12-14"
+ },
+ {
+  "repo": "brahmanggi/pcapsentry",
+  "description": "Offline CLI that analyzes pcap captures and decrypted proxy/LLM-gateway logs for AI-service abuse and network attacks — with MITRE ATT&CK tags, Wireshark pivots, and IOC export for DFIR",
+  "stars": 0,
+  "topics": [],
+  "language": "Go",
+  "homepage": "",
+  "created": "2026-12-09",
+  "last_push": "2026-12-09",
+  "archived": false,
+  "first_seen": "2026-12-14"
+ },
+ {
   "repo": "bryanjonas/mcpcap",
   "description": "Network analysis for the AI age",
   "stars": 0,
@@ -4483,7 +4649,7 @@
   "language": "JavaScript",
   "homepage": "https://usmanshahid.is-a.dev/pc/",
   "created": "2026-11-20",
-  "last_push": "2026-12-07",
+  "last_push": "2026-12-14",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -4778,6 +4944,18 @@
   "first_seen": "2026-11-24"
  },
  {
+  "repo": "dhruv-0512/Real-Time-AI-Intrusion-Detection-using-Conv1D-BiLSTM",
+  "description": "AI-powered intrusion detection system that captures live network traffic using TShark, classifies attacks with a Conv1D-BiLSTM model and visualizes alerts through a Flask-based SOC dashboard.",
+  "stars": 0,
+  "topics": [],
+  "language": "Python",
+  "homepage": "",
+  "created": "2026-07-29",
+  "last_push": "2026-07-29",
+  "archived": false,
+  "first_seen": "2026-12-14"
+ },
+ {
   "repo": "Dhruv11Deshmukh/AI_Honey_network_Cybersec_project",
   "description": "The Autonomous AI Honey-Network uses fake SSH and IoT services to trap attackers. An AI engine generates realistic data to keep them engaged, while Wireshark analyzes traffic. The system detects threats and auto-blocks malicious IPs, improving security dynamically.",
   "stars": 0,
@@ -4788,18 +4966,6 @@
   "last_push": "2026-04-01",
   "archived": false,
   "first_seen": "2026-11-24"
- },
- {
-  "repo": "dhruv348/Real-Time-AI-Intrusion-Detection-using-Conv1D-BiLSTM",
-  "description": "AI-powered intrusion detection system that captures live network traffic using TShark, classifies attacks with a Conv1D-BiLSTM model and visualizes alerts through a Flask-based SOC dashboard.",
-  "stars": 0,
-  "topics": [],
-  "language": "Python",
-  "homepage": "",
-  "created": "2026-07-29",
-  "last_push": "2026-07-29",
-  "archived": false,
-  "first_seen": "2026-12-07"
  },
  {
   "repo": "DhruvKachchhi/AI-Based-Junior-SOC-Analyst",
@@ -4868,7 +5034,7 @@
   "language": "Python",
   "homepage": "",
   "created": "2026-10-01",
-  "last_push": "2026-12-07",
+  "last_push": "2026-12-14",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -4964,7 +5130,7 @@
   "language": "Python",
   "homepage": "",
   "created": "2026-12-06",
-  "last_push": "2026-12-07",
+  "last_push": "2026-12-14",
   "archived": false,
   "first_seen": "2026-11-30"
  },
@@ -5029,6 +5195,27 @@
   "first_seen": "2026-11-24"
  },
  {
+  "repo": "Eya-BenHassine/luminol",
+  "description": "SIEM pipeline in Rust, in progress. Today: offline pcap parsing. Planned: hash-chained hybrid-signed logs, post-quantum TLS readiness map, MCP server hardened against log poisoning.",
+  "stars": 0,
+  "topics": [
+   "mcp",
+   "ml-dsa",
+   "network-security",
+   "pcap",
+   "post-quantum",
+   "rust",
+   "siem",
+   "tamper-evident-logging"
+  ],
+  "language": "Rust",
+  "homepage": "",
+  "created": "2026-12-13",
+  "last_push": "2026-12-13",
+  "archived": false,
+  "first_seen": "2026-12-14"
+ },
+ {
   "repo": "Farhath-Suraiya/NetShield-AI",
   "description": "NetShield AI is an AI-powered network anomaly detection and threat monitoring system that analyzes traffic, detects anomalies, classifies cyberattacks, calculates risk scores, and manages alerts and incidents using ML, React, FastAPI, MongoDB, Wireshark/TShark, PyShark, and Npcap.",
   "stars": 0,
@@ -5048,13 +5235,13 @@
   "language": "Python",
   "homepage": "",
   "created": "2026-08-10",
-  "last_push": "2026-11-29",
+  "last_push": "2026-12-14",
   "archived": false,
   "first_seen": "2026-11-24"
  },
  {
   "repo": "FlavorFiesta/PcapCheck",
-  "description": "报文检查：面向 Windows 的本地抓包分析与中文网络诊断工具，支持 PCAP、TShark、26 条规则和可选 AI 分析。",
+  "description": "报文检查是一款 Windows 本地抓包分析与中文网络诊断工具，支持 PCAP、TShark、50 条本地规则、124 篇知识文章和可选 AI 分析。",
   "stars": 0,
   "topics": [
    "network-analysis",
@@ -5069,7 +5256,7 @@
   "language": "Python",
   "homepage": "",
   "created": "2026-10-20",
-  "last_push": "2026-10-20",
+  "last_push": "2026-12-13",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -5276,7 +5463,7 @@
   "language": "Python",
   "homepage": "",
   "created": "2026-11-01",
-  "last_push": "2026-12-07",
+  "last_push": "2026-12-14",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -5388,30 +5575,6 @@
   "first_seen": "2026-11-24"
  },
  {
-  "repo": "hreskiv/koala-emu",
-  "description": "Network lab emulator for MikroTik: CHR, VPCS and Linux nodes on one Debian host, with a web UI, live Wireshark capture and an MCP server. Bug reports and ideas welcome here.",
-  "stars": 0,
-  "topics": [
-   "chr",
-   "homelab",
-   "kvm",
-   "mcp",
-   "mikrotik",
-   "network-emulator",
-   "network-lab",
-   "networking",
-   "qemu",
-   "routeros",
-   "vpcs"
-  ],
-  "language": "",
-  "homepage": "https://koala-emu.app",
-  "created": "2026-12-05",
-  "last_push": "2026-12-05",
-  "archived": false,
-  "first_seen": "2026-12-07"
- },
- {
   "repo": "humberz/sharkattk",
   "description": "Network packet capture analyser with Claude AI - pcap upload, live capture, conversational analysis",
   "stars": 0,
@@ -5434,6 +5597,18 @@
   "last_push": "2026-11-17",
   "archived": false,
   "first_seen": "2026-11-24"
+ },
+ {
+  "repo": "ifelwindapo/ai-wireshark-agent",
+  "description": "An autonomous AI agent that operates Wireshark through TShark to investigate network traffic, identify anomalies, and generate evidence-based diagnostic reports.",
+  "stars": 0,
+  "topics": [],
+  "language": "Python",
+  "homepage": "",
+  "created": "2026-12-09",
+  "last_push": "2026-12-10",
+  "archived": false,
+  "first_seen": "2026-12-14"
  },
  {
   "repo": "iflyrana/AI-Powered-Deep-Packet-Analyzer",
@@ -5511,6 +5686,18 @@
   "last_push": "2026-03-24",
   "archived": false,
   "first_seen": "2026-11-24"
+ },
+ {
+  "repo": "It0n5/packet-atlas",
+  "description": "A packet analyzer, local AI enabled if desired, with visuals",
+  "stars": 0,
+  "topics": [],
+  "language": "HTML",
+  "homepage": "",
+  "created": "2026-12-08",
+  "last_push": "2026-12-08",
+  "archived": false,
+  "first_seen": "2026-12-14"
  },
  {
   "repo": "itachi-19/pcap-debugger",
@@ -5666,6 +5853,29 @@
   "last_push": "2026-04-02",
   "archived": false,
   "first_seen": "2026-11-24"
+ },
+ {
+  "repo": "JerenzeLevi/wire-spectra",
+  "description": "Smart Packet Exploration, Correlation, Triage and Reasoning Agent: Wireshark network forensics for AI agents (MCP server + Claude Code plugin)",
+  "stars": 0,
+  "topics": [
+   "ai-agents",
+   "claude-code",
+   "mcp",
+   "mcp-server",
+   "network-forensics",
+   "packet-analysis",
+   "pcap",
+   "security",
+   "tshark",
+   "wireshark"
+  ],
+  "language": "Python",
+  "homepage": "",
+  "created": "2026-12-12",
+  "last_push": "2026-12-12",
+  "archived": false,
+  "first_seen": "2026-12-14"
  },
  {
   "repo": "JerryXie599/lovely-carve-linux-forensics",
@@ -6141,7 +6351,7 @@
   "language": "HTML",
   "homepage": "",
   "created": "2026-11-13",
-  "last_push": "2026-12-07",
+  "last_push": "2026-12-14",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -6298,7 +6508,7 @@
   "language": "Java",
   "homepage": "",
   "created": "2026-11-20",
-  "last_push": "2026-12-05",
+  "last_push": "2026-12-10",
   "archived": false,
   "first_seen": "2026-11-30"
  },
@@ -6610,6 +6820,29 @@
   "first_seen": "2026-11-24"
  },
  {
+  "repo": "mrdineshpathro/Above2.0",
+  "description": "ABOVE 3.0 — passive network security monitoring, visibility and defensive analysis for authorized networks. Live/pcap capture, evidence-based device inventory, YAML detection rules, SQLite findings, terminal + localhost web dashboards, optional local AI via Ollama.",
+  "stars": 0,
+  "topics": [
+   "hacking",
+   "hacking-tool",
+   "kali-linux",
+   "kali-linux-hacking",
+   "kali-linux-tools",
+   "network-security",
+   "network-security-tool",
+   "network-visibility",
+   "ollama",
+   "security-tools"
+  ],
+  "language": "Python",
+  "homepage": "",
+  "created": "2026-12-08",
+  "last_push": "2026-12-11",
+  "archived": false,
+  "first_seen": "2026-12-14"
+ },
+ {
   "repo": "MrrAmissah/PacketSage",
   "description": "Evidence-grounded network forensics workspace for bounded packet analysis, exact citations, AI-assisted investigation, timelines and reports.",
   "stars": 0,
@@ -6649,7 +6882,7 @@
   "language": "Python",
   "homepage": "",
   "created": "2025-06-04",
-  "last_push": "2026-05-31",
+  "last_push": "2026-12-10",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -6993,7 +7226,7 @@
   "language": "JavaScript",
   "homepage": "https://oripka.github.io/pcap-ai-graveyard/",
   "created": "2026-11-24",
-  "last_push": "2026-11-30",
+  "last_push": "2026-12-07",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -7017,9 +7250,21 @@
   "language": "JavaScript",
   "homepage": "",
   "created": "2026-05-06",
-  "last_push": "2026-12-06",
+  "last_push": "2026-12-10",
   "archived": false,
   "first_seen": "2026-11-24"
+ },
+ {
+  "repo": "P-K-2-K/ModBus--Tcp-Secuirty-Lab",
+  "description": "Hands-on OT cybersecurity lab using Python, Modbus TCP and Wireshark With Help of Ai",
+  "stars": 0,
+  "topics": [],
+  "language": "Python",
+  "homepage": "",
+  "created": "2026-12-12",
+  "last_push": "2026-12-12",
+  "archived": false,
+  "first_seen": "2026-12-14"
  },
  {
   "repo": "P-Orion/LLM-Powered-Network-Analyzer",
@@ -7057,6 +7302,18 @@
   "first_seen": "2026-11-24"
  },
  {
+  "repo": "PandaAkiraNakai/claude-ciber",
+  "description": "Skills de Claude Code en español para ciberseguridad, CISO (ISO 27001, riesgos, políticas) y redes (Cisco, MikroTik, pcap, nmap)",
+  "stars": 0,
+  "topics": [],
+  "language": "Python",
+  "homepage": "",
+  "created": "2026-12-09",
+  "last_push": "2026-12-09",
+  "archived": false,
+  "first_seen": "2026-12-14"
+ },
+ {
   "repo": "parthiv-lalakiya21/AI-Powered-SOC-Analyst-Agent",
   "description": "AI-powered SOC Analyst Agent that detects ICMP floods, port scans, and SSH brute-force attacks using Python, Tshark, Kali Linux, and Airia AI for automated threat analysis and incident response.",
   "stars": 0,
@@ -7069,6 +7326,38 @@
   "first_seen": "2026-11-24"
  },
  {
+  "repo": "pathprobe-dev/lossight-mcp",
+  "description": "Lossight docs and MCP config examples: offline pcap analyzer with a local stdio MCP server (lossight mcp), 13 read-only tools",
+  "stars": 0,
+  "topics": [
+   "ai-agents",
+   "mcp",
+   "mcp-server",
+   "network-analysis",
+   "packet-capture",
+   "pcap",
+   "wireshark"
+  ],
+  "language": "",
+  "homepage": "https://getpathprobe.com/lossight/",
+  "created": "2026-12-14",
+  "last_push": "2026-12-14",
+  "archived": false,
+  "first_seen": "2026-12-14"
+ },
+ {
+  "repo": "pavitrabanil/AI-IoT-Anomaly-Detection",
+  "description": "AI-Assisted IoT Network Anomaly Detection System using ESP32-S3, DHT11, Python, Machine Learning and Wireshark.",
+  "stars": 0,
+  "topics": [],
+  "language": "",
+  "homepage": "",
+  "created": "2026-12-11",
+  "last_push": "2026-12-11",
+  "archived": false,
+  "first_seen": "2026-12-14"
+ },
+ {
   "repo": "PedroWinckler/painel-wshark-mcp",
   "description": "Painel web local-first Blue Team & Radar LAN integrado ao Wireshark MCP — Redes de Computadores (FANS).",
   "stars": 0,
@@ -7079,6 +7368,31 @@
   "last_push": "2026-11-28",
   "archived": false,
   "first_seen": "2026-11-30"
+ },
+ {
+  "repo": "pes1ug23am910/airtrace",
+  "description": "C11 802.11 capture parser (radiotap, management frames, IEs, EAPOL handshake classification), fuzzed under ASan/UBSan and golden-tested against tshark, plus a Linux hwsim fault lab and rules-vs-LLM triage evaluation in Python.",
+  "stars": 0,
+  "topics": [
+   "802-11",
+   "c",
+   "fuzzing",
+   "hostapd",
+   "libfuzzer",
+   "llm-evaluation",
+   "network-diagnostics",
+   "packet-parser",
+   "pcap",
+   "radiotap",
+   "wifi",
+   "wpa-supplicant"
+  ],
+  "language": "Python",
+  "homepage": "",
+  "created": "2026-09-25",
+  "last_push": "2026-09-27",
+  "archived": false,
+  "first_seen": "2026-11-24"
  },
  {
   "repo": "piterramon33/pcap-ai-analyzer",
@@ -7218,6 +7532,18 @@
   "first_seen": "2026-11-24"
  },
  {
+  "repo": "purvajo22-maker/SecureX-SOC",
+  "description": "AI-Powered Cybersecurity Monitoring System using Splunk, Wireshark and Windows Event Logs.",
+  "stars": 0,
+  "topics": [],
+  "language": "",
+  "homepage": "",
+  "created": "2026-12-12",
+  "last_push": "2026-12-12",
+  "archived": false,
+  "first_seen": "2026-12-14"
+ },
+ {
   "repo": "Pushkar15062007/Smart-Packet-Analyzer",
   "description": "AI Powered Smart Packet Analyzer using Python, FastAPI, Scapy, HTML, CSS and JavaScript.",
   "stars": 0,
@@ -7240,6 +7566,29 @@
   "last_push": "2026-07-28",
   "archived": false,
   "first_seen": "2026-11-24"
+ },
+ {
+  "repo": "qybaihe/nxa",
+  "description": "Network X-ray Anything — A <2 MB pure-Rust headless network forensics & API root-cause engine for AI agents (CLI, WASM, MCP)",
+  "stars": 0,
+  "topics": [
+   "ai-agents",
+   "claude-code",
+   "codex",
+   "har",
+   "mcp",
+   "network-forensics",
+   "pcap",
+   "rust",
+   "wasm",
+   "wireshark"
+  ],
+  "language": "Rust",
+  "homepage": "https://qybaihe.github.io/nxa/",
+  "created": "2026-12-09",
+  "last_push": "2026-12-14",
+  "archived": false,
+  "first_seen": "2026-12-14"
  },
  {
   "repo": "r4z4-1337/PCAP-MAN",
@@ -7266,6 +7615,27 @@
   "first_seen": "2026-11-24"
  },
  {
+  "repo": "rafaelbr/net-triage-ai",
+  "description": "Triagem de rede a partir de PCAP: fluxos, DNS, HTTP, SMTP e metadados TLS, extração de anexos em claro com SHA-256, regras MITRE e relatório com IDs de evidência. Inclui skill para agentes de IA.",
+  "stars": 0,
+  "topics": [
+   "ai-agent",
+   "cybersecurity",
+   "incident-response",
+   "mitre-attack",
+   "network-forensics",
+   "pcap",
+   "python",
+   "tshark"
+  ],
+  "language": "Python",
+  "homepage": "",
+  "created": "2026-12-14",
+  "last_push": "2026-12-14",
+  "archived": false,
+  "first_seen": "2026-12-14"
+ },
+ {
   "repo": "Raghavgupta39/Network-Communication-Analyzer-with-AI-Based-Threat-Detection",
   "description": "Developed a network security monitoring and traffic analysis system using Python, Flask, and Scapy for packet capture, network traffic analysis, feature extraction, and protocol monitoring. Implemented rule-based threat detection and machine learning-based anomaly detection using Isolation Forest, incorporating risk scoring.",
   "stars": 0,
@@ -7276,6 +7646,27 @@
   "last_push": "2026-09-30",
   "archived": false,
   "first_seen": "2026-11-24"
+ },
+ {
+  "repo": "RainyMarks/RainyMCP",
+  "description": "Self-contained MCP (Model Context Protocol) SSE server wrapping tshark for passive packet, TLS/SSL handshake, IPSec/ISAKMP, DNS, and X.509 certificate inspection",
+  "stars": 0,
+  "topics": [
+   "defensive-security",
+   "mcp",
+   "network-analysis",
+   "pcap",
+   "tls",
+   "traffic-analysis",
+   "tshark",
+   "x509"
+  ],
+  "language": "Python",
+  "homepage": "",
+  "created": "2026-01-02",
+  "last_push": "2026-12-10",
+  "archived": false,
+  "first_seen": "2026-12-14"
  },
  {
   "repo": "rajeshrjjohn/AI-Based-Network-Traffic-Anomaly-Detection",
@@ -7433,29 +7824,6 @@
   "first_seen": "2026-11-24"
  },
  {
-  "repo": "rootcastleco/Rootcastle-Network-Monitor",
-  "description": "Rootcastle Network Monitor is a comprehensive UWP (Universal Windows Platform) network monitoring and security analysis application that combines real-time traffic telemetry, host discovery, port scanning, and an AI-powered security analyst (SOFIA) in a single operator-friendly dashboard.",
-  "stars": 0,
-  "topics": [
-   "cybersecurity",
-   "network",
-   "networking",
-   "nmap",
-   "rootcastle",
-   "security",
-   "tcp",
-   "udp",
-   "uwp",
-   "wireshark"
-  ],
-  "language": "Visual Basic .NET",
-  "homepage": "https://rootcastle.com/",
-  "created": "2026-01-05",
-  "last_push": "2026-01-12",
-  "archived": false,
-  "first_seen": "2026-11-24"
- },
- {
   "repo": "roronoazoro-hacked/network-packet-analyzer",
   "description": "AI-powered network packet analyzer with threat intelligence, MITRE ATT&CK mapping, ML anomaly detection and live web dashboard",
   "stars": 0,
@@ -7609,7 +7977,7 @@
   "language": "Python",
   "homepage": "",
   "created": "2026-10-05",
-  "last_push": "2026-12-07",
+  "last_push": "2026-12-14",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -7648,6 +8016,29 @@
   "last_push": "2026-03-27",
   "archived": false,
   "first_seen": "2026-11-24"
+ },
+ {
+  "repo": "Satendersanwal/pcap-analyzer",
+  "description": "Analyze .pcap files: URLs, headers, bodies & frequency, plus API inventory, security findings and OpenAPI/Postman/HAR export. Python + React.",
+  "stars": 0,
+  "topics": [
+   "apisecurity",
+   "docker",
+   "http",
+   "network-analysis",
+   "openai",
+   "pcap",
+   "python",
+   "react",
+   "tcp",
+   "wireshark"
+  ],
+  "language": "Python",
+  "homepage": "https://pcap-analyzer-szc6.onrender.com",
+  "created": "2026-12-08",
+  "last_push": "2026-12-08",
+  "archived": false,
+  "first_seen": "2026-12-14"
  },
  {
   "repo": "satsbee09/Deep-Packet-Analyzer-with-Ai",
@@ -7857,9 +8248,21 @@
   "language": "TypeScript",
   "homepage": "",
   "created": "2026-11-03",
-  "last_push": "2026-12-03",
+  "last_push": "2026-12-13",
   "archived": false,
   "first_seen": "2026-11-24"
+ },
+ {
+  "repo": "shenderrelar/TrafficProject",
+  "description": "基于 Python + Flask 的网络流量威胁研判平台，融合 Snort 风格规则引擎、MITRE ATT&CK 攻击链映射、DeepSeek AI 研判，支持离线 PCAP 解析 + 实时网卡监控 + Word 报告导出全链路闭环。",
+  "stars": 0,
+  "topics": [],
+  "language": "Python",
+  "homepage": "",
+  "created": "2026-12-08",
+  "last_push": "2026-12-08",
+  "archived": false,
+  "first_seen": "2026-12-14"
  },
  {
   "repo": "shihabskytar/HEXCORE",
@@ -7946,7 +8349,7 @@
   "language": "",
   "homepage": "",
   "created": "2026-12-03",
-  "last_push": "2026-12-03",
+  "last_push": "2026-12-11",
   "archived": false,
   "first_seen": "2026-12-07"
  },
@@ -8067,18 +8470,6 @@
   "first_seen": "2026-11-24"
  },
  {
-  "repo": "Srishtiaideveloper/Network-Intrusion-Detection-System",
-  "description": "Enterprise-grade Network Intrusion Detection System (NIDS) & SOC Command Center built on authentic NSL-KDD benchmark data. Features multi-class ML (XGBoost/RF), Zero-Day Anomaly Detection, Explainable AI (SHAP), live Scapy packet sniffing, PCAP forensics, and automated firewall rule synthesis (Windows/Linux) aligned with MITRE ATT&CK.",
-  "stars": 0,
-  "topics": [],
-  "language": "Python",
-  "homepage": "",
-  "created": "2026-01-24",
-  "last_push": "2026-08-28",
-  "archived": false,
-  "first_seen": "2026-11-24"
- },
- {
   "repo": "Sub-lime-time/mcp-wireshark",
   "description": "MCP server for network packet analysis, built on shark",
   "stars": 0,
@@ -8149,6 +8540,18 @@
   "last_push": "2026-08-13",
   "archived": false,
   "first_seen": "2026-11-24"
+ },
+ {
+  "repo": "tamarsy/AI-AGENT---ids-pcap-validator-",
+  "description": "ids pcap validator",
+  "stars": 0,
+  "topics": [],
+  "language": "Python",
+  "homepage": "",
+  "created": "2026-12-10",
+  "last_push": "2026-12-10",
+  "archived": false,
+  "first_seen": "2026-12-14"
  },
  {
   "repo": "tbj2005/LLM-diagnosis",
@@ -8233,6 +8636,34 @@
   "last_push": "2026-09-05",
   "archived": false,
   "first_seen": "2026-11-24"
+ },
+ {
+  "repo": "TitanHold/net2rust",
+  "description": "Pure-Rust network diagnostics suite: socket and route inspection, NDIS ETW and PCAP/PCAPNG packet analysis, LAN discovery, offline OSINT, and Wi-Fi/Bluetooth LE tools, with Win32/Iced GUIs, CLI and a policy-gated MCP server.",
+  "stars": 0,
+  "topics": [
+   "bluetooth-low-energy",
+   "etw",
+   "guap",
+   "iced",
+   "lan-discovery",
+   "mcp",
+   "network-diagnostics",
+   "networking",
+   "osint",
+   "packet-analysis",
+   "pcap",
+   "rust",
+   "titanhold",
+   "wifi",
+   "win32"
+  ],
+  "language": "Rust",
+  "homepage": "https://guap.ca/net2rust/",
+  "created": "2026-12-10",
+  "last_push": "2026-12-14",
+  "archived": false,
+  "first_seen": "2026-12-14"
  },
  {
   "repo": "troybelle/pcap-mcp",
@@ -8508,6 +8939,18 @@
   "first_seen": "2026-11-30"
  },
  {
+  "repo": "Waniza-Khan/AI-Powered-Intrusion-Detection-Prevention-System-for-Zero-Day-Attacks",
+  "description": "Near real-time zero-day Intrusion Detection & Prevention System using Scapy/Tshark packet analysis, Isolation Forest/One-Class SVM/Random Forest, weighted threat scoring, and automated mitigation.",
+  "stars": 0,
+  "topics": [],
+  "language": "",
+  "homepage": "",
+  "created": "2026-12-12",
+  "last_push": "2026-12-12",
+  "archived": false,
+  "first_seen": "2026-12-14"
+ },
+ {
   "repo": "WasiimSheb/Network-traffic-agent",
   "description": "AI agent for analyzing PCAP files, detecting network threats, and generating automated security summaries.",
   "stars": 0,
@@ -8555,7 +8998,7 @@
   "language": "Python",
   "homepage": "https://weiguang-2099.github.io/DFilterForge/",
   "created": "2026-08-31",
-  "last_push": "2026-12-07",
+  "last_push": "2026-12-10",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -8694,7 +9137,7 @@
   "language": "Python",
   "homepage": "",
   "created": "2026-10-22",
-  "last_push": "2026-12-06",
+  "last_push": "2026-12-14",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -8825,7 +9268,7 @@
   "language": "HTML",
   "homepage": "",
   "created": "2026-08-19",
-  "last_push": "2026-11-14",
+  "last_push": "2026-12-09",
   "archived": false,
   "first_seen": "2026-11-24"
  },
@@ -8861,7 +9304,7 @@
   "language": "HTML",
   "homepage": "https://zeeviiii.github.io/pcap-lessons/",
   "created": "2026-11-24",
-  "last_push": "2026-12-06",
+  "last_push": "2026-12-13",
   "archived": false,
   "first_seen": "2026-11-24"
  },
