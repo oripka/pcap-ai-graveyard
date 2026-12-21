@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14",
+  "checked": "2026-12-21",
   "top": 40,
   "work": 5,
   "repos": {
@@ -25,6 +25,12 @@
       "active_months": 6,
       "working_months": 6,
       "commits": 85,
+      "capped": false
+    },
+    "A-G-U-P-T-A/wireshark-mcp": {
+      "active_months": 3,
+      "working_months": 1,
+      "commits": 11,
       "capped": false
     },
     "Cyphercoda/LLM-Packet-Analyzer": {
@@ -69,12 +75,6 @@
       "commits": 13,
       "capped": false
     },
-    "A-G-U-P-T-A/wireshark-mcp": {
-      "active_months": 2,
-      "working_months": 1,
-      "commits": 9,
-      "capped": false
-    },
     "kspviswa/pktai": {
       "active_months": 2,
       "working_months": 1,
@@ -85,6 +85,12 @@
       "active_months": 2,
       "working_months": 1,
       "commits": 7,
+      "capped": false
+    },
+    "ushouldknoww/Hybrid-Analyzer": {
+      "active_months": 3,
+      "working_months": 2,
+      "commits": 16,
       "capped": false
     },
     "khuynh22/mcp-wireshark": {
@@ -117,6 +123,12 @@
       "commits": 13,
       "capped": false
     },
+    "eamaster/tracepilot-network-agent": {
+      "active_months": 5,
+      "working_months": 5,
+      "commits": 99,
+      "capped": false
+    },
     "greywolf8/PCAP-Analyzer": {
       "active_months": 7,
       "working_months": 0,
@@ -135,6 +147,12 @@
       "commits": 500,
       "capped": true
     },
+    "bx33661/Wireshark-MCP": {
+      "active_months": 10,
+      "working_months": 8,
+      "commits": 228,
+      "capped": false
+    },
     "Veer-Parikh/fyp": {
       "active_months": 6,
       "working_months": 1,
@@ -147,28 +165,22 @@
       "commits": 83,
       "capped": false
     },
-    "bx33661/Wireshark-MCP": {
-      "active_months": 10,
-      "working_months": 8,
-      "commits": 192,
-      "capped": false
-    },
     "wgthomas/wireshark-mcp": {
       "active_months": 2,
       "working_months": 0,
       "commits": 2,
       "capped": false
     },
+    "netwho/PacketCircle": {
+      "active_months": 7,
+      "working_months": 5,
+      "commits": 210,
+      "capped": false
+    },
     "P-Orion/LLM-Powered-Network-Analyzer": {
       "active_months": 2,
       "working_months": 0,
       "commits": 4,
-      "capped": false
-    },
-    "netwho/PacketCircle": {
-      "active_months": 7,
-      "working_months": 5,
-      "commits": 209,
       "capped": false
     },
     "SyntheticSovereign/Azure-SOC-AI-Enhanced-Homelab": {
@@ -189,6 +201,12 @@
       "commits": 14,
       "capped": false
     },
+    "HendrikReh/fireshark": {
+      "active_months": 2,
+      "working_months": 2,
+      "commits": 314,
+      "capped": false
+    },
     "zombat/sonic": {
       "active_months": 4,
       "working_months": 4,
@@ -204,7 +222,7 @@
     "zeitgeist-c/NetSonar": {
       "active_months": 7,
       "working_months": 3,
-      "commits": 72,
+      "commits": 73,
       "capped": false
     },
     "ClementG91/MCP-FlowSentinel": {
@@ -223,24 +241,6 @@
       "active_months": 2,
       "working_months": 2,
       "commits": 14,
-      "capped": false
-    },
-    "ProxymanApp/TCPViewer": {
-      "active_months": 9,
-      "working_months": 9,
-      "commits": 193,
-      "capped": false
-    },
-    "RainbowCloudLabs/omcipcap": {
-      "active_months": 9,
-      "working_months": 6,
-      "commits": 127,
-      "capped": false
-    },
-    "RomainRicord/WireMCP-rs": {
-      "active_months": 5,
-      "working_months": 3,
-      "commits": 28,
       "capped": false
     }
   }
