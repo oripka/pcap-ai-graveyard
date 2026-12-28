@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "top": 40,
   "work": 5,
   "repos": {
@@ -19,6 +19,18 @@
       "active_months": 8,
       "working_months": 3,
       "commits": 66,
+      "capped": false
+    },
+    "Kdhungel/netra": {
+      "active_months": 2,
+      "working_months": 1,
+      "commits": 19,
+      "capped": false
+    },
+    "daniissac/framecite": {
+      "active_months": 5,
+      "working_months": 2,
+      "commits": 16,
       "capped": false
     },
     "MuthoniGathiithi/Network-Security-AI-agent": {
@@ -45,28 +57,22 @@
       "commits": 5,
       "capped": false
     },
+    "Gurjas2112/Wireshark_PCAP_Anomaly_Detection": {
+      "active_months": 6,
+      "working_months": 0,
+      "commits": 8,
+      "capped": false
+    },
     "bhat-shubham/NetNerve_V0_Demo": {
       "active_months": 9,
       "working_months": 4,
       "commits": 126,
       "capped": false
     },
-    "daniissac/framecite": {
-      "active_months": 5,
-      "working_months": 2,
-      "commits": 16,
-      "capped": false
-    },
     "MSVKManeesh/Projects": {
       "active_months": 6,
       "working_months": 5,
       "commits": 162,
-      "capped": false
-    },
-    "Gurjas2112/Wireshark_PCAP_Anomaly_Detection": {
-      "active_months": 5,
-      "working_months": 0,
-      "commits": 7,
       "capped": false
     },
     "Anthrasaxx/pcap-alert-pipeline": {
@@ -99,6 +105,12 @@
       "commits": 33,
       "capped": false
     },
+    "ninedter/pcap-hunter": {
+      "active_months": 2,
+      "working_months": 2,
+      "commits": 500,
+      "capped": true
+    },
     "Richierich69696/AI-Boosted-Intrusion-Sniffer": {
       "active_months": 2,
       "working_months": 0,
@@ -110,12 +122,6 @@
       "working_months": 3,
       "commits": 131,
       "capped": false
-    },
-    "ninedter/pcap-hunter": {
-      "active_months": 2,
-      "working_months": 2,
-      "commits": 500,
-      "capped": true
     },
     "burak1203/Cyber-Security-LLM": {
       "active_months": 2,
@@ -204,7 +210,7 @@
     "HendrikReh/fireshark": {
       "active_months": 2,
       "working_months": 2,
-      "commits": 314,
+      "commits": 368,
       "capped": false
     },
     "zombat/sonic": {
@@ -228,19 +234,13 @@
     "ClementG91/MCP-FlowSentinel": {
       "active_months": 6,
       "working_months": 5,
-      "commits": 74,
+      "commits": 76,
       "capped": false
     },
     "hemanjali2130/dns-anomaly-detection": {
       "active_months": 2,
       "working_months": 0,
       "commits": 4,
-      "capped": false
-    },
-    "niusulong/TShark2MCP": {
-      "active_months": 2,
-      "working_months": 2,
-      "commits": 14,
       "capped": false
     }
   }

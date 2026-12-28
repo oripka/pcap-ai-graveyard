@@ -19,22 +19,22 @@ This repository keeps the census. A script sweeps GitHub every week, a second on
 ## The numbers
 
 <!-- stats:start -->
-**617** repositories and **29** hosted or commercial tools, as of **2026-12-21**.
+**640** repositories and **29** hosted or commercial tools, as of **2026-12-28**.
 
 | | Count | Share |
 |---|--:|--:|
-| 🫀 Alive | 174 | 28% |
-| 🤒 Coughing | 216 | 35% |
-| 📉 Flatlined | 169 | 27% |
-| 🪦 Buried | 57 | 9% |
+| 🫀 Alive | 185 | 29% |
+| 🤒 Coughing | 223 | 35% |
+| 📉 Flatlined | 172 | 27% |
+| 🪦 Buried | 59 | 9% |
 | 🏺 Embalmed | 1 | 0% |
 
-- **275** (45%) were created and last pushed on the same date.
-- **377** (61%) were worked on for a week or less.
+- **283** (44%) were created and last pushed on the same date.
+- **392** (61%) were worked on for a week or less.
 - Median time between creation and last push: **1 day**.
-- **411** (67%) have no stars at all. The author did not star it either.
-- **131** (21%) are MCP servers.
-- Born per year: 2023: 3, 2024: 9, 2025: 85, 2026: 520.
+- **426** (67%) have no stars at all. The author did not star it either.
+- **140** (22%) are MCP servers.
+- Born per year: 2023: 3, 2024: 10, 2025: 85, 2026: 542.
 <!-- stats:end -->
 
 ## Hosted and commercial plots
@@ -46,31 +46,31 @@ Tools with a website instead of, or next to, a repository. There are no stars to
 |---|---|---|---|---|
 | [Wireshark](https://www.wireshark.org/) | the original | 🫀 Alive | page last edited 2026-12-16 (Last-Modified header) | The one everybody here came to replace. Still standing, still free, and has not asked what a context window is. |
 | [PcapAI](https://pcapai.com) | hosted | 🫀 Alive | page last edited 2026-12-01 (newest sitemap entry) | Alive, and charging nine dollars. That is more business model than most of this cemetery ever had. |
-| [logcat.ai PCAP Analyzer](https://logcat.ai/pcap-analyzer/) | hosted | 🫀 Alive | page last edited 2026-12-21 (newest sitemap entry) | A log analysis company that noticed packets are also logs, if you squint. |
+| [logcat.ai PCAP Analyzer](https://logcat.ai/pcap-analyzer/) | hosted | 🫀 Alive | page last edited 2026-12-28 (newest sitemap entry) | A log analysis company that noticed packets are also logs, if you squint. |
 | [NetNerve](https://netnerve.online) | hosted | 🫀 Alive | page last edited 2026-12-07 (newest sitemap entry) | Outgrew its vercel.app address and moved to a real domain. In this neighbourhood that counts as a dynasty. |
-| [PcapAnalyzer](https://pcap-analyzer-seven.vercel.app) | self-hosted | 🫀 Alive | page last edited 2026-12-20 (last push to its repository) | The newborn. Honest about being a beta, honest about only seeing sample captures. We will be back in six months with flowers or a cake. |
+| [PcapAnalyzer](https://pcap-analyzer-seven.vercel.app) | self-hosted | 🫀 Alive | site answered on 2026-12-28, edit date not published | The newborn. Honest about being a beta, honest about only seeing sample captures. We will be back in six months with flowers or a cake. |
 | [PacketSafari](https://www.packetsafari.com/analyzer/) | hosted | 🫀 Alive | page last edited 2026-11-20 (newest sitemap entry) | Alive, and the one keeping this register. No stone, only a spade. Judged by the same dates as everyone else. |
-| [Selector Packet Copilot](https://packetcopilot.selector.ai/) | hosted | 🪦 Buried | site answered on 2026-12-21, edit date not published | Answered our visit with HTTP 503 and the words 'unconditional drop overload'. Network people will appreciate the root cause being in the banner. |
-| [A-Packets](https://apackets.com) | hosted | 🫀 Alive | site answered on 2026-12-21, edit date not published | Was here before the AI tools arrived and will be here after. Listed as the cemetery's groundskeeper. |
+| [Selector Packet Copilot](https://packetcopilot.selector.ai/) | hosted | 🪦 Buried | site answered on 2026-12-28, edit date not published | Answered our visit with HTTP 503 and the words 'unconditional drop overload'. Network people will appreciate the root cause being in the banner. |
+| [A-Packets](https://apackets.com) | hosted | 🫀 Alive | site answered on 2026-12-28, edit date not published | Was here before the AI tools arrived and will be here after. Listed as the cemetery's groundskeeper. |
 | [PacketSnitch](https://packetsnitch.com/ai-pcap-analysis/) | desktop | 🫀 Alive | page last edited 2026-12-09 (declared by the page) | The page says 'Last updated: November 21, 2026'. A site that states its own date of last activity. We could retire. |
 | [PCAP Analyser (cloudssfdc)](https://www.producthunt.com/products/pcap-analyser) | hosted | ❔ No site of its own | Product Hunt listing only | Four followers and one review on Product Hunt, three stars. Root cause in sixty seconds, audience still pending. |
 | [AuraSniff](https://www.producthunt.com/posts/aurasniff) | cli | ❔ No site of its own | Product Hunt listing only | aurasniff.com is a shop for perfume and body spray. We assume it is unrelated. It is still the best-smelling entry here. |
-| [VisualEther](https://www.visualether.com) | desktop | 🫀 Alive | site answered on 2026-12-21, edit date not published | An elder that learned MCP. Not vibe-coded, just adapting to the climate. |
+| [VisualEther](https://www.visualether.com) | desktop | 🫀 Alive | site answered on 2026-12-28, edit date not published | An elder that learned MCP. Not vibe-coded, just adapting to the climate. |
 | [Cisco Meraki AI PCAP Analyzer](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Troubleshooting_and_Support/Troubleshooting/AI_PCAP_Analyzer) | vendor | 🫀 Alive | page last edited 2026-09-16 (declared by the page) | Will not die. Will be renamed. |
-| [GNS3 AI packet analysis](https://docs.gns3.com/docs-3.1-en/ai-tools/use-ai-packet-analysis) | vendor | 🫀 Alive | site answered on 2026-12-21, edit date not published | Every product gets an AI tab eventually. This is the lab simulator's. |
-| [PacketPilot AI](https://packetpilotai.com) | prompt pack | 🫀 Alive | site answered on 2026-12-21, edit date not published | Skipped building the tool and sells the prompts. Possibly the only one here that read the room. |
-| [Fraunhofer NetCapVis](https://netcapvis.igd.fraunhofer.de/) | hosted | 🫀 Alive | site answered on 2026-12-21, edit date not published | Publicly funded, therefore immortal. |
+| [GNS3 AI packet analysis](https://docs.gns3.com/docs-3.1-en/ai-tools/use-ai-packet-analysis) | vendor | 🫀 Alive | site answered on 2026-12-28, edit date not published | Every product gets an AI tab eventually. This is the lab simulator's. |
+| [PacketPilot AI](https://packetpilotai.com) | prompt pack | 🫀 Alive | site answered on 2026-12-28, edit date not published | Skipped building the tool and sells the prompts. Possibly the only one here that read the room. |
+| [Fraunhofer NetCapVis](https://netcapvis.igd.fraunhofer.de/) | hosted | 🪦 Buried | site answered on 2026-12-28, edit date not published | Publicly funded, therefore immortal. |
 | [ChatTCP](https://chattcp.com/en) | hosted | 🫀 Alive | page last edited 2026-12-19 (newest sitemap entry) | Turns a three-way handshake into a group chat. SYN left on read. |
 | [LLM-Shark](https://www.telecomhall.net/t/llm-shark-an-ai-tool-to-analyze-signaling-in-pcap-format/36312) | desktop | ❔ No site of its own | forum announcement, one post | Announced in one forum post, which is also the whole thread. The signalling was one-way. |
-| [PCAP-LM](https://blog.apnic.net/2026/11/06/pcap-lm-helping-ai-assistants-read-network-traffic/) | research | 🫀 Alive | page last edited 2026-11-06 (declared by the page) | Research, so it cannot die. It can only stop being cited. |
-| [cPacket AI](https://www.cpacket.com) | vendor | 🫀 Alive | page last edited 2026-12-21 (Last-Modified header) | Has hardware, customers and a price list. Wandered in by mistake and is asking the way out. |
+| [PCAP-LM](https://blog.apnic.net/2026/11/06/pcap-lm-helping-ai-assistants-read-network-traffic/) | research | 🤒 Coughing | page last edited 2026-11-06 (declared by the page) | Research, so it cannot die. It can only stop being cited. |
+| [cPacket AI](https://www.cpacket.com) | vendor | 🫀 Alive | page last edited 2026-12-15 (newest sitemap entry) | Has hardware, customers and a price list. Wandered in by mistake and is asking the way out. |
 | [Riverbed IQ (NPM 360)](https://www.riverbed.com/products/appresponse/) | vendor | 🫀 Alive | page last edited 2026-12-17 (declared by the page) | Causal, predictive, generative and agentic, all in one press release. Too large for a plot; has been offered the mausoleum. |
 | [DynamiteLab (formerly PacketTotal)](https://dynamitelab.com/) | hosted | 🪦 Buried | shut down 2026-06-06, by its own announcement | 2017 – June 6, 2026. The only resident with a proper obituary on its own front page. Not vibe-coded, not a weekend project, and still gone. Rest well. |
-| [Red Hand Analytics](https://redhand.io/analyzer) | hosted | 🫀 Alive | site answered on 2026-12-21, edit date not published | Caught red-handed being useful. Under observation. |
-| [pcapanalyzer.com](https://pcapanalyzer.com/) | hosted | 🫀 Alive | site answered on 2026-12-21, edit date not published | Says 'PCAP' and 'analysis' more often per paragraph than any capture contains SYNs. The search engines have been notified. |
-| [CloudShark Enterprise](https://www.cloudshark.io/) | vendor | 🫀 Alive | page last edited 2026-12-14 (newest sitemap entry) | Was sharing captures in a browser before any of this yard was dug. Brings the packets and lets you bring the AI, which is one way to never be buried here. |
-| [Anonymize-pcap](https://gitlab.com/ipv6muppen/anonymize-pcap) | gitlab | 🫀 Alive | page last edited 2026-12-21 (newest sitemap entry) | Lives on GitLab, where our weekly sweep does not look. Zero stars, one week old, and solving the problem every upload-your-capture tool here ignores. |
-| [Frame Bench (Netomize)](https://netomize.ca/) | desktop | 🫀 Alive | site answered on 2026-12-21, edit date not published | The model drafts, the app builds, and the app shows what it sends before sending it. Here as a visitor: the AI part cannot die before it is born. |
+| [Red Hand Analytics](https://redhand.io/analyzer) | hosted | 🫀 Alive | site answered on 2026-12-28, edit date not published | Caught red-handed being useful. Under observation. |
+| [pcapanalyzer.com](https://pcapanalyzer.com/) | hosted | 🫀 Alive | site answered on 2026-12-28, edit date not published | Says 'PCAP' and 'analysis' more often per paragraph than any capture contains SYNs. The search engines have been notified. |
+| [CloudShark Enterprise](https://www.cloudshark.io/) | vendor | 🫀 Alive | page last edited 2026-12-16 (newest sitemap entry) | Was sharing captures in a browser before any of this yard was dug. Brings the packets and lets you bring the AI, which is one way to never be buried here. |
+| [Anonymize-pcap](https://gitlab.com/ipv6muppen/anonymize-pcap) | gitlab | 🫀 Alive | page last edited 2026-12-28 (newest sitemap entry) | Lives on GitLab, where our weekly sweep does not look. Zero stars, one week old, and solving the problem every upload-your-capture tool here ignores. |
+| [Frame Bench (Netomize)](https://netomize.ca/) | desktop | 🫀 Alive | site answered on 2026-12-28, edit date not published | The model drafts, the app builds, and the app shows what it sends before sending it. Here as a visitor: the AI part cannot die before it is born. |
 | [CryptoPosture](https://cryptoposture.duckdns.org/) | hosted | 🤒 Coughing | page last edited 2026-09-18 (Last-Modified header) | Checks whether your mail is encrypted in transit. Hosted on a free dynamic DNS name, so we check on it weekly. |
 | [Pcaptix (Sevana)](https://sevana.biz/our-products-pcaptix/) | desktop | 🫀 Alive | page last edited 2026-11-18 (declared by the page) | Wireshark tells you a packet was lost; this one says the call sounded bad, and plays it back. Free, offline and no account, which leaves the cemetery very little to bill. |
 <!-- hosted:end -->
@@ -82,35 +82,35 @@ Sorted by [pulse score](#how-this-is-measured). The complete register is in [GRA
 <!-- top:start -->
 | # | Repository | Status | Pulse | ★ | Born | Last push | Worked on | Epitaph |
 |--:|---|---|--:|--:|---|---|--:|---|
-| 1 | [bx33661/Wireshark-MCP](https://github.com/bx33661/Wireshark-MCP) | 🫀 Alive | 92 | 449 | 2026-02-07 | 2026-12-19 | 315 d | 'Production-grade', says PyPI. Still pushing, so no flowers yet. |
-| 2 | [ProxymanApp/TCPViewer](https://github.com/ProxymanApp/TCPViewer) | 🫀 Alive | 89 | 615 | 2026-04-23 | 2026-12-14 | 235 d | A native Mac app by people who ship native Mac apps for a living. Six hundred stars and a pulse. Came to visit, brought flowers. |
-| 3 | [ninedter/pcap-hunter](https://github.com/ninedter/pcap-hunter) | 🫀 Alive | 89 | 183 | 2025-11-22 | 2026-12-14 | 387 d | More than a year of commits. Does not belong here and knows it. |
-| 4 | [kspviswa/local-packet-whisperer](https://github.com/kspviswa/local-packet-whisperer) | 🫀 Alive | 88 | 153 | 2024-02-23 | 2026-12-06 | 1017 d | 'A fun project', says the description. Honest advertising deserves a proper stone. |
-| 5 | [khuynh22/mcp-wireshark](https://github.com/khuynh22/mcp-wireshark) | 🫀 Alive | 84 | 73 | 2025-11-04 | 2026-12-11 | 402 d | More than a year of commits. Does not belong here and knows it. |
-| 6 | [NotYuSheng/TracePcap](https://github.com/NotYuSheng/TracePcap) | 🫀 Alive | 82 | 72 | 2026-01-31 | 2026-12-18 | 321 d | Pulse present. No flowers yet. |
-| 7 | [A-G-U-P-T-A/wireshark-mcp](https://github.com/A-G-U-P-T-A/wireshark-mcp) | 🫀 Alive | 79 | 26 | 2025-03-31 | 2026-12-19 | 628 d | More than a year of commits. Does not belong here and knows it. |
-| 8 | [kspviswa/pktai](https://github.com/kspviswa/pktai) | 🫀 Alive | 78 | 30 | 2025-08-09 | 2026-12-06 | 484 d | Still maintained after a year. Visiting, not residing. |
-| 9 | [netwho/PacketCircle](https://github.com/netwho/PacketCircle) | 🫀 Alive | 77 | 36 | 2026-02-13 | 2026-12-15 | 305 d | A Wireshark plugin that draws traffic as a circle. No AI in the description, which makes it the most honest entry in the yard. |
-| 10 | [sebaandrada-cell/PcapAnalyzer](https://github.com/sebaandrada-cell/PcapAnalyzer) | 🫀 Alive | 75 | 264 | 2026-10-21 | 2026-12-20 | 60 d | Still breathing. We check again next week. |
-| 11 | [mcpcap/mcpcap](https://github.com/mcpcap/mcpcap) | 🤒 Coughing | 75 | 55 | 2025-09-09 | 2026-10-06 | 392 d | Last seen pushing in October 2026. Faint pulse. |
-| 12 | [NormB/sipnab](https://github.com/NormB/sipnab) | 🫀 Alive | 72 | 43 | 2026-06-13 | 2026-12-20 | 190 d | Pulse present. No flowers yet. |
-| 13 | [Cyphercoda/LLM-Packet-Analyzer](https://github.com/Cyphercoda/LLM-Packet-Analyzer) | 🫀 Alive | 71 | 8 | 2025-04-07 | 2026-12-06 | 608 d | Still maintained after a year. Visiting, not residing. |
-| 14 | [bhat-shubham/NetNerve_V0_Demo](https://github.com/bhat-shubham/NetNerve_V0_Demo) | 🫀 Alive | 69 | 6 | 2025-05-15 | 2026-11-27 | 561 d | More than a year of commits. Does not belong here and knows it. |
-| 15 | [hvaandres/PcapAnalyzer](https://github.com/hvaandres/PcapAnalyzer) | 🤒 Coughing | 67 | 13 | 2023-12-10 | 2026-10-05 | 1030 d | Last seen pushing in October 2026. Faint pulse. |
-| 16 | [MuthoniGathiithi/Network-Security-AI-agent](https://github.com/MuthoniGathiithi/Network-Security-AI-agent) | 🤒 Coughing | 63 | 6 | 2025-01-16 | 2026-10-07 | 629 d | Quiet since October 2026. Could still be a long holiday. |
-| 17 | [wgthomas/wireshark-mcp](https://github.com/wgthomas/wireshark-mcp) | 🫀 Alive | 62 | 2 | 2026-02-02 | 2026-12-07 | 308 d | Pulse present. No flowers yet. |
-| 18 | [RainbowCloudLabs/omcipcap](https://github.com/RainbowCloudLabs/omcipcap) | 🤒 Coughing | 60 | 11 | 2026-02-24 | 2026-10-17 | 235 d | Quiet since October 2026. Could still be a long holiday. |
-| 19 | [HendrikReh/fireshark](https://github.com/HendrikReh/fireshark) | 🫀 Alive | 59 | 1 | 2026-03-15 | 2026-12-18 | 278 d | Alive at the time of writing, which is all anyone can say. |
-| 20 | [eamaster/tracepilot-network-agent](https://github.com/eamaster/tracepilot-network-agent) | 🫀 Alive | 59 | 0 | 2025-12-30 | 2026-12-18 | 353 d | Alive at the time of writing, which is all anyone can say. |
-| 21 | [MSVKManeesh/Projects](https://github.com/MSVKManeesh/Projects) | 🫀 Alive | 59 | 0 | 2025-06-04 | 2026-12-10 | 554 d | More than a year of commits. Does not belong here and knows it. |
+| 1 | [bx33661/Wireshark-MCP](https://github.com/bx33661/Wireshark-MCP) | 🫀 Alive | 92 | 455 | 2026-02-07 | 2026-12-19 | 315 d | 'Production-grade', says PyPI. Still pushing, so no flowers yet. |
+| 2 | [ninedter/pcap-hunter](https://github.com/ninedter/pcap-hunter) | 🫀 Alive | 90 | 184 | 2025-11-22 | 2026-12-28 | 401 d | More than a year of commits. Does not belong here and knows it. |
+| 3 | [ProxymanApp/TCPViewer](https://github.com/ProxymanApp/TCPViewer) | 🫀 Alive | 89 | 613 | 2026-04-23 | 2026-12-14 | 235 d | A native Mac app by people who ship native Mac apps for a living. Six hundred stars and a pulse. Came to visit, brought flowers. |
+| 4 | [kspviswa/local-packet-whisperer](https://github.com/kspviswa/local-packet-whisperer) | 🫀 Alive | 87 | 153 | 2024-02-23 | 2026-12-06 | 1017 d | 'A fun project', says the description. Honest advertising deserves a proper stone. |
+| 5 | [khuynh22/mcp-wireshark](https://github.com/khuynh22/mcp-wireshark) | 🫀 Alive | 83 | 74 | 2025-11-04 | 2026-12-11 | 402 d | More than a year of commits. Does not belong here and knows it. |
+| 6 | [NotYuSheng/TracePcap](https://github.com/NotYuSheng/TracePcap) | 🫀 Alive | 83 | 74 | 2026-01-31 | 2026-12-27 | 330 d | Pulse present. No flowers yet. |
+| 7 | [A-G-U-P-T-A/wireshark-mcp](https://github.com/A-G-U-P-T-A/wireshark-mcp) | 🫀 Alive | 78 | 26 | 2025-03-31 | 2026-12-19 | 628 d | More than a year of commits. Does not belong here and knows it. |
+| 8 | [kspviswa/pktai](https://github.com/kspviswa/pktai) | 🫀 Alive | 77 | 30 | 2025-08-09 | 2026-12-06 | 484 d | Still maintained after a year. Visiting, not residing. |
+| 9 | [netwho/PacketCircle](https://github.com/netwho/PacketCircle) | 🫀 Alive | 76 | 36 | 2026-02-13 | 2026-12-15 | 305 d | A Wireshark plugin that draws traffic as a circle. No AI in the description, which makes it the most honest entry in the yard. |
+| 10 | [mcpcap/mcpcap](https://github.com/mcpcap/mcpcap) | 🤒 Coughing | 74 | 55 | 2025-09-09 | 2026-10-06 | 392 d | Last seen pushing in October 2026. Faint pulse. |
+| 11 | [NormB/sipnab](https://github.com/NormB/sipnab) | 🫀 Alive | 73 | 43 | 2026-06-13 | 2026-12-28 | 198 d | Pulse present. No flowers yet. |
+| 12 | [Cyphercoda/LLM-Packet-Analyzer](https://github.com/Cyphercoda/LLM-Packet-Analyzer) | 🫀 Alive | 70 | 8 | 2025-04-07 | 2026-12-06 | 608 d | Still maintained after a year. Visiting, not residing. |
+| 13 | [bhat-shubham/NetNerve_V0_Demo](https://github.com/bhat-shubham/NetNerve_V0_Demo) | 🫀 Alive | 68 | 6 | 2025-05-15 | 2026-11-27 | 561 d | More than a year of commits. Does not belong here and knows it. |
+| 14 | [hvaandres/PcapAnalyzer](https://github.com/hvaandres/PcapAnalyzer) | 🤒 Coughing | 66 | 13 | 2023-12-10 | 2026-10-05 | 1030 d | Last seen pushing in October 2026. Faint pulse. |
+| 15 | [MuthoniGathiithi/Network-Security-AI-agent](https://github.com/MuthoniGathiithi/Network-Security-AI-agent) | 🤒 Coughing | 62 | 6 | 2025-01-16 | 2026-10-07 | 629 d | Quiet since October 2026. Could still be a long holiday. |
+| 16 | [wgthomas/wireshark-mcp](https://github.com/wgthomas/wireshark-mcp) | 🫀 Alive | 61 | 2 | 2026-02-02 | 2026-12-07 | 308 d | Pulse present. No flowers yet. |
+| 17 | [daniissac/framecite](https://github.com/daniissac/framecite) | 🫀 Alive | 60 | 0 | 2025-02-28 | 2026-12-25 | 665 d | Still maintained after a year. Visiting, not residing. |
+| 18 | [RainbowCloudLabs/omcipcap](https://github.com/RainbowCloudLabs/omcipcap) | 🤒 Coughing | 59 | 11 | 2026-02-24 | 2026-10-17 | 235 d | Quiet since October 2026. Could still be a long holiday. |
+| 19 | [HendrikReh/fireshark](https://github.com/HendrikReh/fireshark) | 🫀 Alive | 59 | 1 | 2026-03-15 | 2026-12-26 | 286 d | Alive at the time of writing, which is all anyone can say. |
+| 20 | [Gurjas2112/Wireshark_PCAP_Anomaly_Detection](https://github.com/Gurjas2112/Wireshark_PCAP_Anomaly_Detection) | 🫀 Alive | 59 | 0 | 2025-05-29 | 2026-12-23 | 573 d | Still maintained after a year. Visiting, not residing. |
+| 21 | [Kdhungel/netra](https://github.com/Kdhungel/netra) | 🫀 Alive | 59 | 0 | 2024-08-30 | 2026-12-22 | 844 d | More than a year of commits. Does not belong here and knows it. |
 | 22 | [ushouldknoww/Hybrid-Analyzer](https://github.com/ushouldknoww/Hybrid-Analyzer) | 🫀 Alive | 59 | 0 | 2025-10-24 | 2026-12-15 | 417 d | Still maintained after a year. Visiting, not residing. |
-| 23 | [FzRsLLaSheR/NetLens](https://github.com/FzRsLLaSheR/NetLens) | 🫀 Alive | 58 | 20 | 2026-11-19 | 2026-12-13 | 24 d | No AI anywhere, and does not pretend. Runs malware behind a fake Internet and shows its working. One of at least thirty repos called NetLens; this is the one that knows what a beacon is. |
-| 24 | [ClementG91/MCP-FlowSentinel](https://github.com/ClementG91/MCP-FlowSentinel) | 🫀 Alive | 58 | 1 | 2026-04-11 | 2026-12-21 | 254 d | Still breathing. We check again next week. |
+| 23 | [FzRsLLaSheR/NetLens](https://github.com/FzRsLLaSheR/NetLens) | 🫀 Alive | 58 | 21 | 2026-11-19 | 2026-12-13 | 24 d | No AI anywhere, and does not pretend. Runs malware behind a fake Internet and shows its working. One of at least thirty repos called NetLens; this is the one that knows what a beacon is. |
+| 24 | [ClementG91/MCP-FlowSentinel](https://github.com/ClementG91/MCP-FlowSentinel) | 🫀 Alive | 58 | 1 | 2026-04-11 | 2026-12-28 | 261 d | Still breathing. We check again next week. |
 | 25 | [zeitgeist-c/NetSonar](https://github.com/zeitgeist-c/NetSonar) | 🫀 Alive | 58 | 1 | 2026-03-28 | 2026-12-19 | 266 d | Pulse present. No flowers yet. |
-| 26 | [RainyMarks/RainyMCP](https://github.com/RainyMarks/RainyMCP) | 🫀 Alive | 58 | 0 | 2026-01-02 | 2026-12-10 | 342 d | Pulse present. No flowers yet. |
-| 27 | [MoShouSecurity/Easy_Analyzer](https://github.com/MoShouSecurity/Easy_Analyzer) | 🤒 Coughing | 57 | 33 | 2026-09-30 | 2026-11-04 | 35 d | Survived roughly one billing cycle of API credits. |
-| 28 | [Guang84/Network-Analyzer](https://github.com/Guang84/Network-Analyzer) | 🤒 Coughing | 56 | 2 | 2024-05-02 | 2026-09-16 | 867 d | Quiet since September 2026. Could still be a long holiday. |
-| 29 | [zombat/sonic](https://github.com/zombat/sonic) | 🫀 Alive | 56 | 1 | 2026-03-04 | 2026-11-26 | 267 d | Pulse present. No flowers yet. |
+| 26 | [eamaster/tracepilot-network-agent](https://github.com/eamaster/tracepilot-network-agent) | 🫀 Alive | 58 | 0 | 2025-12-30 | 2026-12-18 | 353 d | Alive at the time of writing, which is all anyone can say. |
+| 27 | [MSVKManeesh/Projects](https://github.com/MSVKManeesh/Projects) | 🫀 Alive | 58 | 0 | 2025-06-04 | 2026-12-10 | 554 d | More than a year of commits. Does not belong here and knows it. |
+| 28 | [RainyMarks/RainyMCP](https://github.com/RainyMarks/RainyMCP) | 🫀 Alive | 57 | 0 | 2026-01-02 | 2026-12-10 | 342 d | Pulse present. No flowers yet. |
+| 29 | [MoShouSecurity/Easy_Analyzer](https://github.com/MoShouSecurity/Easy_Analyzer) | 🤒 Coughing | 56 | 33 | 2026-09-30 | 2026-11-04 | 35 d | Survived roughly one billing cycle of API credits. |
 | 30 | [Anthrasaxx/pcap-alert-pipeline](https://github.com/Anthrasaxx/pcap-alert-pipeline) | 🫀 Alive | 56 | 0 | 2025-06-25 | 2026-11-18 | 511 d | More than a year of commits. Does not belong here and knows it. |
 <!-- top:end -->
 
@@ -124,8 +124,8 @@ Created and last pushed on the same date. Sorted by the stars collected on the w
 | [krantikumara/-kranti-sip-pcap-analyzer](https://github.com/krantikumara/-kranti-sip-pcap-analyzer) | 133 | 2026-04-18 | AI-powered SIP PCAP analyzer with call flow, hold/resume detection, and GPT-4o chat |
 | [tuliperis/SharkMCP](https://github.com/tuliperis/SharkMCP) | 35 | 2025-06-14 | A tshark MCP server for packet capture and analysis |
 | [0xhackerfren/Pcap-Analysis-MCP](https://github.com/0xhackerfren/Pcap-Analysis-MCP) | 9 | 2025-12-04 | MCP implementation of PCAP file analysis tools to bring functionality to SOC and DFIR AI agents. |
+| [shiqingxxs/PCAPdroid-MCP-v2.1-ShiQing](https://github.com/shiqingxxs/PCAPdroid-MCP-v2.1-ShiQing) | 7 | 2026-10-20 | PCAPdroid-MCP-v2.1-ShiQing |
 | [pkbythebay29/wireshark-local-rag-analyst](https://github.com/pkbythebay29/wireshark-local-rag-analyst) | 7 | 2025-06-01 | A fully local, self-learning Retrieval-Augmented Generation (RAG) pipeline for analyzing Wireshark `.pcap` lo… |
-| [shiqingxxs/PCAPdroid-MCP-v2.1-ShiQing](https://github.com/shiqingxxs/PCAPdroid-MCP-v2.1-ShiQing) | 6 | 2026-10-20 | PCAPdroid-MCP-v2.1-ShiQing |
 | [tasselx/wireshark-mcp](https://github.com/tasselx/wireshark-mcp) | 4 | 2026-06-15 | A Model Context Protocol (MCP) server that empowers AI agents with Wireshark/tshark capabilities for deep pac… |
 | [Amaze-with-AI/PCAP-Analyzer](https://github.com/Amaze-with-AI/PCAP-Analyzer) | 3 | 2025-10-02 | AI-powered PCAP analyzer with MCP: natural-language flow analysis, QUIC/TCP/UDP detection, and threat insight… |
 | [privatefound/AI-PCAP-Analyzer](https://github.com/privatefound/AI-PCAP-Analyzer) | 3 | 2025-12-12 | AI PCAP Analyzer revolutionizes network forensics by combining a modern, ultra-wide interface with a Local AI… |
